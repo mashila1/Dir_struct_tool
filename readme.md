@@ -6,6 +6,7 @@ This is a tool can generate file tree.
 - **Visual Tree Editor**: Add folders and files to build a directory structure.
 - **Export to Text**: Generate a text representation of the tree, similar to the `tree /f` command.
 - **Context Menu**: Right-click on items to add children or delete.
+- **Load from Folder**: Load a folder and its children.
 
 ## How to Run
 
